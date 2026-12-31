@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>龙娘语音小屋</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #21143d, #65458c, #d69bc9);
+      color: white;
+      font-family: sans-serif;
+      text-align: center;
+    }
+    h1 { font-size: 32px; }
+    p { color: #f4e7ff; }
+    .dragon { font-size: 76px; }
+    .room {
+      width: min(90%, 440px);
+      padding: 24px 12px;
+      box-sizing: border-box;
+      border-radius: 24px;
+      background: #ffffff20;
+      border: 1px solid #ffffff55;
+    }
+  </style>
+</head>
+<body>
+  <div class="room">
+    <div class="dragon">🐉</div>
+    <h1>龙娘语音小屋</h1>
+    <p>嗨，我来啦！今天想聊点什么？</p>
+    <elevenlabs-convai agent-id="agent_9801mb55vvyffbst0ktny00rvjtz"></elevenlabs-convai>
+  </div>
+  <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+</body>
+</html>
